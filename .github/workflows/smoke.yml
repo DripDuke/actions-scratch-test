@@ -1,0 +1,11 @@
+name: ScratchSmoke
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: hi
+        run: echo hello
